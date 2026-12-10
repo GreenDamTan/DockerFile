@@ -1,0 +1,1 @@
+deb [trusted=yes check-valid-until=no] https://cn.mirrors.lierfang.com/debian-ports/trixie/ sid main

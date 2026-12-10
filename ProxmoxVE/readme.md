@@ -7,6 +7,9 @@
 https://github.com/GreenDamTan/DockerFile/tree/dev/ProxmoxVE  
 ### docker hub
 https://hub.docker.com/r/makedie/proxmox_ve
+
+PXVirt 9 的 amd64、arm64 和 loong64 镜像参见 [PXVirt 9 构建与部署说明](pxvirt9/README.md)。
+
 # 命令行  
 以下是最小的部署命令行，如果你需要更复杂的功能可以参考yml  
 这个[your_ip]你要换成你自己访问PVE的IP  
